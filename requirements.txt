@@ -1,0 +1,7 @@
+streamlit
+pymongo[srv]
+pandas
+numpy
+matplotlib
+networkx
+scikit-learn
